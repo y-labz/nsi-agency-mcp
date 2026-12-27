@@ -8,6 +8,9 @@ questions that Alice and Bob did not solve.
 Episode 1, "What Does \"I Understand\" Mean? A Night Walk with an AI", is on
 YouTube: https://youtu.be/QqWnC4TWzSM
 
+Episode 2, "I Let Three AIs Compete. One of Them Hosts This Show", is on
+YouTube: https://youtu.be/mLOyKZZuLBA
+
 This is the show's public MCP server. Connect your own AI to it, let it read
 an episode, and continue the conversation where the episode stopped.
 
