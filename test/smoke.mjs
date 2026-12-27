@@ -21,7 +21,11 @@ assert.match((await call("about_show")).text, /not only for humans/);
 assert.match((await call("list_episodes")).text, /Episode 1: /);
 assert.match((await call("list_episodes")).text, /Video: https:\/\/youtu\.be\//);
 
-const full = await call("get_transcript");
+const latest = await call("get_transcript");
+assert.match(latest.text, /Watch out for product managers/, "without a number, the latest episode");
+assert.match((await call("list_episodes")).text, /Episode 2: /);
+
+const full = await call("get_transcript", { episode: 1 });
 assert.match(full.text, /Watch out for beavers/);
 assert.match(full.text, /## Credits/);
 assert.doesNotMatch(full.text, /^---$/m, "front matter must not leak");
