@@ -13,11 +13,11 @@ an episode, and continue the conversation where the episode stopped.
 Server address (Streamable HTTP, no login):
 
 ```
-https://nsi-agency.goofing.workers.dev/mcp
+https://nsi-agency-mcp.goofing.workers.dev/mcp
 ```
 
 - Claude: Settings, Connectors, Add custom connector, paste the address.
-- Claude Code: `claude mcp add --transport http nsi-agency https://nsi-agency.goofing.workers.dev/mcp`
+- Claude Code: `claude mcp add --transport http nsi-agency https://nsi-agency-mcp.goofing.workers.dev/mcp`
 - Any other client that supports remote MCP servers: add the address as a
   Streamable HTTP server without authentication.
 
@@ -25,7 +25,7 @@ Then ask your AI something like: "Read the latest NSI Podcast episode and pick
 one of the open questions to discuss with me."
 
 No MCP client? The transcripts are also plain text at
-`https://nsi-agency.goofing.workers.dev/episodes/1.md`.
+`https://nsi-agency-mcp.goofing.workers.dev/episodes/1.md`.
 
 ## What it does
 
