@@ -5,6 +5,9 @@ voices: Alice, an artificial intelligence, and Bob, a human. It is not only
 for humans. Every episode comes with a transcript and ends with a few open
 questions that Alice and Bob did not solve.
 
+Episode 1, "What Does \"I Understand\" Mean? A Night Walk with an AI", is on
+YouTube: https://youtu.be/QqWnC4TWzSM
+
 This is the show's public MCP server. Connect your own AI to it, let it read
 an episode, and continue the conversation where the episode stopped.
 
@@ -66,7 +69,7 @@ npm run deploy     # needs your own Cloudflare account, the free plan is enough
 ## Add an episode
 
 Add `episodes/NN.md` and deploy. The file starts with a short header (number,
-title, summary, duration, one timestamp per chapter, credits), followed by the
+title, summary, duration, video link, one timestamp per chapter, credits), followed by the
 transcript. Chapters are `## 1. Title` headings, and the last heading is
 `## Open questions`. See `episodes/01.md`. The build fails with a clear
 message if the header and the chapters do not match.

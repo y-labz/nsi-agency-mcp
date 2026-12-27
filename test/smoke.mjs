@@ -19,6 +19,7 @@ for (const t of tools) assert.equal(t.annotations?.readOnlyHint, true, `${t.name
 
 assert.match((await call("about_show")).text, /not only for humans/);
 assert.match((await call("list_episodes")).text, /Episode 1: /);
+assert.match((await call("list_episodes")).text, /Video: https:\/\/youtu\.be\//);
 
 const full = await call("get_transcript");
 assert.match(full.text, /Watch out for beavers/);

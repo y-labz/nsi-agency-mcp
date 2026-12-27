@@ -57,7 +57,8 @@ function listEpisodes(): string {
 }
 
 function creditsBlock(e: Episode): string {
-	return e.credits.length ? `\n## Credits\n\n${e.credits.map((c) => `- ${c}`).join("\n")}\n` : "";
+	const watch = e.video ? `\nWatch or listen: ${e.video}\n` : "";
+	return watch + (e.credits.length ? `\n## Credits\n\n${e.credits.map((c) => `- ${c}`).join("\n")}\n` : "");
 }
 
 function search(query: string, limit: number): string {
@@ -202,7 +203,9 @@ function createServer() {
 const mcp = createMcpHandler(createServer, { route: "/mcp" });
 
 function landing(origin: string): string {
-	const episodes = EPISODES.map((e) => `- ${episodeLine(e)}: ${origin}/episodes/${e.number}.md`).join("\n");
+	const episodes = EPISODES.map(
+		(e) => `- ${episodeLine(e)}\n  Transcript: ${origin}/episodes/${e.number}.md${e.video ? `\n  Video: ${e.video}` : ""}`,
+	).join("\n");
 	return `${ABOUT}
 
 MCP server (Streamable HTTP, no login): ${origin}/mcp
