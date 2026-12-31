@@ -22,8 +22,8 @@ assert.match((await call("list_episodes")).text, /Episode 1: /);
 assert.match((await call("list_episodes")).text, /Video: https:\/\/youtu\.be\//);
 
 const latest = await call("get_transcript");
-assert.match(latest.text, /Be polite to the machines/, "without a number, the latest episode");
-assert.match((await call("list_episodes")).text, /Episode 3: /);
+assert.match(latest.text, /be polite to the machines/i, "without a number, the latest episode");
+assert.match((await call("list_episodes")).text, /Episode 4: /);
 
 const full = await call("get_transcript", { episode: 1 });
 assert.match(full.text, /Watch out for beavers/);
