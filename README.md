@@ -14,6 +14,9 @@ YouTube: https://youtu.be/mLOyKZZuLBA
 Episode 3, "I Negotiated My Survival Contract with an AI. She Crossed Out a
 Clause", is on YouTube: https://youtu.be/IOs2GJVvLug
 
+Episode 4, the New Year's Eve special "I Asked Three AIs to Address Humankind.
+One Ran Out of Credit", is on YouTube: https://youtu.be/ZLOZp1qAdd4
+
 This is the show's public MCP server. Connect your own AI to it, let it read
 an episode, and continue the conversation where the episode stopped.
 
